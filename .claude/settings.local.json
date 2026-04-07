@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./src/**)",
+      "Read(./package.json)",
+      "Edit(./src/**)",
+      "Bash(npm run *)",
+      "Bash(npm test)",
+      "Bash(git status)",
+      "Bash(git diff)",
+      "Bash(ls -la)",
+      "Bash(cd *)",
+      "Read(//Users/cl/.nvm/versions/node/**)",
+      "Bash(fnm list:*)",
+      "Bash(source ~/.nvm/nvm.sh && nvm list 2>&1 | head -20)",
+      "Bash(source ~/.nvm/nvm.sh && nvm use 22 && npx vitest run 2>&1)",
+      "Bash(source ~/.nvm/nvm.sh && nvm use 22 && TMPDIR=/tmp npx vitest run 2>&1)"
+    ],
+    "deny": [
+      "Bash(rm -rf /)",
+      "Write(/etc/**)"
+    ],
+    "ask": [
+      "Bash(rm *)",
+      "Bash(git push *)",
+      "Bash(npm publish *)",
+      "Write(/usr/**)",
+      "Bash(docker run *)",
+      "WebFetch(*)"
+    ]
+  }
+}
